@@ -128,6 +128,7 @@ log.info('Opening the TTACart login page');
 .
 ├── .github/workflows/     # CI pipeline (GitHub Actions)
 ├── docs/                  # Documentation
+│   └── TTACART_LOGIN_E2E_FLOW.md  # Login & add-to-cart flow guide
 ├── rules/                 # Project/test rules and conventions
 ├── src/
 │   ├── ai/
@@ -150,7 +151,7 @@ log.info('Opening the TTACart login page');
 │   │   ├── Login/
 │   │   │   └── login.spec.ts  # Login flow with @p0 smoke tag
 │   │   └── e2e/
-│   │       └── e2e_Checkout.spec.ts  # End-to-end checkout flow (placeholder)
+│   │       └── e2e_AddToCart.spec.ts  # E2E: login + add product to cart
 │   └── utils/
 │       ├── CustomReporter.ts    # TTA HTML reporter with AI tabs
 │       ├── DataGenerator.ts     # Faker-based test data builders
