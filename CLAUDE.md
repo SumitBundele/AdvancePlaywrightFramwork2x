@@ -13,7 +13,7 @@ npx playwright install
 npx playwright test
 
 # Run a single test file
-npx playwright test src/tests/example.spec.ts
+npx playwright test src/tests/Login/login.spec.ts
 
 # Headed mode
 npx playwright test --headed

@@ -12,3 +12,9 @@ node_modules/
 /logs/
 /reports/
 /tta-report/
+
+# Local tools
+/tools/
+
+# IDE/agent configs
+.opencode/

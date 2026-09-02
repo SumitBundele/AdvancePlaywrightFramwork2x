@@ -147,7 +147,10 @@ log.info('Opening the TTACart login page');
 │   │   └── ItemDetailPage.ts
 │   ├── testdata/          # Static and generated test data
 │   ├── tests/             # Test specs
-│   │   └── login.spec.ts  # Login flow with @p0 smoke tag
+│   │   ├── Login/
+│   │   │   └── login.spec.ts  # Login flow with @p0 smoke tag
+│   │   └── e2e/
+│   │       └── e2e_Checkout.spec.ts  # End-to-end checkout flow (placeholder)
 │   └── utils/
 │       ├── CustomReporter.ts    # TTA HTML reporter with AI tabs
 │       ├── DataGenerator.ts     # Faker-based test data builders
@@ -222,7 +225,7 @@ npx playwright test
 Run a specific test file:
 
 ```bash
-npx playwright test src/tests/example.spec.ts
+npx playwright test src/tests/Login/login.spec.ts
 ```
 
 Run in headed mode:
