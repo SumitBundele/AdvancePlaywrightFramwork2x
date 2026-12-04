@@ -1,0 +1,11 @@
+Draft: drafts\product-and-order-api.generated.spec.ts | scenarios=5 steps=21 mapped=21 todo=0
+Draft: drafts\shopping-cart.generated.spec.ts | scenarios=5 steps=27 mapped=27 todo=0
+Draft: drafts\checkout.generated.spec.ts | scenarios=5 steps=41 mapped=41 todo=0
+Draft: drafts\user-login.generated.spec.ts | scenarios=4 steps=14 mapped=14 todo=0
+Index: drafts\generation-index.md
+
+DRAFT ONLY: human review is required before moving any draft into tests/ or committing it.
+
+Draft: drafts\comment-driven.generated.spec.ts | comments=6
+
+DRAFT ONLY: human review is required before moving this draft into tests/ or committing it.

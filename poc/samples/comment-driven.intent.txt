@@ -1,0 +1,6 @@
+// Open the login page
+// Log in with valid credentials
+// Add "Aurora Backpack" to the cart
+// Open the cart
+// Assert the cart contains "Aurora Backpack"
+// Assert the cart badge shows "1"

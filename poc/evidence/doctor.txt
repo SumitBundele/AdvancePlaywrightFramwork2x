@@ -1,0 +1,13 @@
+# QA Coding Assistant - doctor
+
+- Node.js: v24.15.0
+- Working directory: C:\Users\SBundele\Documents\AdvancePlaywrightFramework\poc
+- PoC root: C:\Users\SBundele\Documents\AdvancePlaywrightFramework\poc
+- Playwright dependency: found
+- Mock app: found
+- Feature files: 4
+- Test specs: 5
+- Mock variant: v1
+- LLM mode: offline deterministic mode
+
+Next: npm run poc:test (repo root) or npm test (inside poc/).

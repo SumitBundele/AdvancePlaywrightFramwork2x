@@ -3,7 +3,16 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "poc:test": "playwright test --config poc/playwright.config.ts",
+    "poc:test:headed": "playwright test --config poc/playwright.config.ts --headed",
+    "poc:report": "playwright show-report poc/playwright-report",
+    "poc:mock": "node poc/mock-app/server.mjs",
+    "poc:agent": "node poc/agent/cli.mjs",
+    "poc:evidence": "node poc/scripts/run-evidence.mjs",
+    "poc:demo": "node poc/scripts/demo-locator.mjs",
+    "poc:typecheck": "npx tsc -p poc/tsconfig.json --noEmit"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -19,5 +28,8 @@
     "jsonpath-plus": "^10.4.0",
     "winston": "^3.19.0",
     "xlsx": "^0.18.5"
+  },
+  "dependencies": {
+    "pdf-parse": "^1.1.1"
   }
 }

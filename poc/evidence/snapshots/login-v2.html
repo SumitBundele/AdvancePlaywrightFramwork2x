@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in | QA Shop</title>
+  <style>
+    :root { color-scheme: light; --ink:#17202a; --muted:#5d6d7e; --brand:#0f766e; --line:#d5dbdb; --bg:#f7f9f9; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Segoe UI, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+    .topbar { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:14px 24px; background:#fff; border-bottom:1px solid var(--line); }
+    .brand { font-weight:800; color:var(--brand); text-decoration:none; letter-spacing:.3px; }
+    .nav { display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+    .nav a { color:var(--ink); text-decoration:none; font-weight:600; }
+    .nav a:hover { color:var(--brand); }
+    .who { color:var(--muted); font-size:14px; }
+    .badge { display:inline-grid; place-items:center; min-width:20px; height:20px; padding:0 6px; border-radius:999px; background:var(--brand); color:#fff; font-size:12px; margin-left:4px; }
+    main { width:min(980px, calc(100% - 32px)); margin:28px auto 70px; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    h2 { margin:0 0 14px; font-size:20px; }
+    .sub { color:var(--muted); margin:0 0 24px; }
+    .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:22px; margin-bottom:16px; box-shadow:0 1px 2px rgba(0,0,0,.03); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+    .product { display:flex; flex-direction:column; gap:10px; height:100%; }
+    .product h3 { margin:0; font-size:17px; }
+    .muted { color:var(--muted); font-size:14px; }
+    .price { font-weight:800; font-size:18px; }
+    .row { display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+    label { display:block; font-weight:600; font-size:14px; margin:0 0 6px; }
+    input { width:100%; padding:10px 12px; border:1px solid #aeb6bf; border-radius:8px; font:inherit; background:#fff; }
+    input:focus { outline:2px solid #99f6e4; border-color:var(--brand); }
+    button, .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; border:0; border-radius:8px; padding:10px 16px; background:var(--brand); color:#fff; font:inherit; font-weight:700; cursor:pointer; text-decoration:none; }
+    button.secondary, .btn.secondary { background:#e8f6f4; color:var(--brand); }
+    button.link { background:none; color:var(--brand); padding:0; font-weight:600; }
+    button:disabled { opacity:.55; cursor:not-allowed; }
+    .field { margin-bottom:14px; }
+    .alert { padding:12px 14px; border-radius:9px; background:#fdecea; border:1px solid #f5b7b1; color:#922b21; margin-bottom:16px; font-weight:600; }
+    .notice { padding:12px 14px; border-radius:9px; background:#e8f6f4; border:1px solid #a7dfd8; color:#0b534c; margin-bottom:16px; font-weight:600; }
+    .cart-line { display:grid; grid-template-columns:2fr 110px 110px 104px; gap:12px; align-items:center; padding:12px 0; border-bottom:1px solid var(--line); }
+    .cart-line:last-child { border-bottom:0; }
+    .totals { margin-top:18px; margin-left:auto; width:min(330px,100%); }
+    .totals div { display:flex; justify-content:space-between; padding:4px 0; }
+    .totals .grand { border-top:1px solid var(--line); margin-top:8px; padding-top:10px; font-weight:800; font-size:18px; }
+    .hint { margin-top:18px; padding:12px; background:#fef9e7; border:1px solid #f7dc6f; border-radius:8px; font-size:14px; }
+    .actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+    .success { font-size:42px; font-weight:900; color:var(--brand); margin:0 0 8px; }
+    code { background:#eef2f3; padding:2px 6px; border-radius:5px; }
+    @media (max-width:640px) { .cart-line { grid-template-columns:1fr; } .totals { width:100%; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/login">QA Shop</a>
+    
+  </header>
+  <main>
+    <section class="card" style="max-width:460px;margin:8vh auto 0">
+      <h1>QA Shop Login</h1>
+      <p class="sub">Synthetic demo store for the AI QA Coding Assistant PoC.</p>
+      
+      <form method="post" action="/login" novalidate>
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username"
+                 value="" data-test="user-name">
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password"
+                 data-test="pass-word">
+        </div>
+        <button type="submit" data-test="sign-in-button">Sign in</button>
+      </form>
+      <p class="hint" data-test="login-credentials">
+        Demo accounts: <code>test_user / TestPass1!</code> and <code>locked_user / TestPass1!</code>
+      </p>
+    </section></main>
+  <script>document.documentElement.dataset.variant = "v2";</script>
+</body>
+</html>

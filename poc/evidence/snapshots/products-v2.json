@@ -1,0 +1,42 @@
+{
+  "variant": "v2",
+  "count": 4,
+  "products": [
+    {
+      "id": "p-1001",
+      "displayName": "Aurora Backpack",
+      "price": 29.99,
+      "currency": "USD",
+      "inStock": true,
+      "description": "Weather-resistant everyday backpack. Synthetic demo product.",
+      "name": "Aurora Backpack"
+    },
+    {
+      "id": "p-1002",
+      "displayName": "Nimbus Bike Light",
+      "price": 15.5,
+      "currency": "USD",
+      "inStock": true,
+      "description": "Rechargeable 400 lumen bike light. Synthetic demo product.",
+      "name": "Nimbus Bike Light"
+    },
+    {
+      "id": "p-1003",
+      "displayName": "Terra Water Bottle",
+      "price": 9.75,
+      "currency": "USD",
+      "inStock": true,
+      "description": "Insulated 750ml bottle. Synthetic demo product.",
+      "name": "Terra Water Bottle"
+    },
+    {
+      "id": "p-1004",
+      "displayName": "Orbit Notebook",
+      "price": 6.25,
+      "currency": "USD",
+      "inStock": false,
+      "description": "Dotted A5 notebook. Currently out of stock (negative-path demo).",
+      "name": "Orbit Notebook"
+    }
+  ]
+}

@@ -2,6 +2,11 @@
 
 A TypeScript test automation framework built on [Playwright](https://playwright.dev/) for UI and API testing, with a modular structure for page objects, fixtures, config, and test data.
 
+> **AI Enablement QA PoC – Option B: QA Coding Assistant**  
+> A self-contained, runnable PoC lives in [`poc/`](poc/README.md). It includes a local mock shop app/API, 19 BDD scenarios, 21 Playwright checks, a QA Coding Assistant CLI, a locator-change failure demo, and a complete evidence pack.  
+> Quick start: `npm run poc:test` and `npm run poc:evidence`.  
+> Submission write-up: [`poc/docs/WRITTEN_RESPONSE.md`](poc/docs/WRITTEN_RESPONSE.md).
+
 ## Tech Stack
 
 - **Playwright** (`@playwright/test`) - browser automation and test runner

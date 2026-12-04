@@ -1,0 +1,18 @@
+Mock app switched to v2 (data-test attributes renamed, API title -> name)
+Wrote evidence\locator-failure.log
+Brittle locator test exit code: 1 (expected non-zero)
+Wrote evidence\api-contract-failure.log
+Brittle API contract test exit code: 1 (expected non-zero)
+Wrote evidence\v2-resilience-run.log
+Accessible-locator regression run exit code: 0
+
+Locator demo evidence:
+  - evidence/locator-failure.log
+  - evidence/locator-triage.md
+  - evidence/locator-repair.md
+  - evidence/api-contract-failure.log
+  - evidence/api-contract-triage.md
+  - evidence/v2-resilience-run.log
+Mock app restored to v1
+(node:27640) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)

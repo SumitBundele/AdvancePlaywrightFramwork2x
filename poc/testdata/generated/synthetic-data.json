@@ -1,0 +1,222 @@
+{
+  "generatedAt": "2026-12-04T10:02:06.241Z",
+  "seed": 20261204,
+  "synthetic": true,
+  "notice": "Synthetic data only. No real customer, employee or production data is used.",
+  "cases": {
+    "checkout": [
+      {
+        "caseId": "CHK-POS-01",
+        "category": "positive",
+        "firstName": "Quinn",
+        "lastName": "Lane",
+        "postalCode": "33GBU",
+        "email": "quinn.lane.yvhy@example.test",
+        "notes": "Valid synthetic customer for happy-path checkout.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-POS-02",
+        "category": "positive",
+        "firstName": "Drew",
+        "lastName": "Parker",
+        "postalCode": "7Q7Q7",
+        "email": "drew.parker.a66p@example.test",
+        "notes": "Valid synthetic customer for happy-path checkout.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-POS-03",
+        "category": "positive",
+        "firstName": "Sage",
+        "lastName": "Reed",
+        "postalCode": "G4SJ7",
+        "email": "sage.reed.sc34@example.test",
+        "notes": "Valid synthetic customer for happy-path checkout.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-BND-01",
+        "category": "boundary",
+        "firstName": "A",
+        "lastName": "Z",
+        "postalCode": "AB12",
+        "email": "boundary.1@example.test",
+        "notes": "Minimum accepted postal-code length.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-BND-02",
+        "category": "boundary",
+        "firstName": "A",
+        "lastName": "Z",
+        "postalCode": "UHK9QY2RZL",
+        "email": "boundary.2@example.test",
+        "notes": "Maximum accepted postal-code length.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-NEG-01",
+        "category": "negative",
+        "email": "negative@example.test",
+        "firstName": "",
+        "lastName": "Stone",
+        "postalCode": "AB12",
+        "notes": "Missing first name.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-NEG-02",
+        "category": "negative",
+        "email": "negative@example.test",
+        "firstName": "Avery",
+        "lastName": "",
+        "postalCode": "AB12",
+        "notes": "Missing last name.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-NEG-03",
+        "category": "negative",
+        "email": "negative@example.test",
+        "firstName": "Avery",
+        "lastName": "Stone",
+        "postalCode": "",
+        "notes": "Missing postal code.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-NEG-04",
+        "category": "negative",
+        "email": "negative@example.test",
+        "firstName": "Avery",
+        "lastName": "Stone",
+        "postalCode": "AB1",
+        "notes": "Postal code shorter than 4 characters.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-NEG-05",
+        "category": "negative",
+        "email": "negative@example.test",
+        "firstName": "Avery",
+        "lastName": "Stone",
+        "postalCode": "5UG4UW66LU4",
+        "notes": "Postal code longer than 10 characters.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-NEG-06",
+        "category": "negative",
+        "email": "negative@example.test",
+        "firstName": "Avery",
+        "lastName": "Stone",
+        "postalCode": "AB-12",
+        "notes": "Postal code contains a disallowed character.",
+        "synthetic": true
+      },
+      {
+        "caseId": "CHK-NEG-07",
+        "category": "negative",
+        "email": "negative@example.test",
+        "firstName": "<script>alert(1)</script>",
+        "lastName": "O'Brien",
+        "postalCode": "AB12",
+        "notes": "Special characters to validate output escaping.",
+        "synthetic": true
+      }
+    ],
+    "login": [
+      {
+        "caseId": "LOG-POS-01",
+        "category": "positive",
+        "username": "test_user",
+        "password": "TestPass1!",
+        "expected": "inventory",
+        "synthetic": true
+      },
+      {
+        "caseId": "LOG-NEG-01",
+        "category": "negative",
+        "username": "test_user",
+        "password": "wrong-password",
+        "expected": "Invalid username or password.",
+        "synthetic": true
+      },
+      {
+        "caseId": "LOG-BND-01",
+        "category": "boundary",
+        "username": "test_user",
+        "password": "T3st!abc",
+        "expected": "invalid credentials (8-character boundary password)",
+        "synthetic": true
+      },
+      {
+        "caseId": "LOG-INV-01",
+        "category": "invalid",
+        "username": "",
+        "password": "7RXV6VCMNMCB",
+        "expected": "Username is required.",
+        "synthetic": true
+      },
+      {
+        "caseId": "LOG-INV-02",
+        "category": "invalid",
+        "username": "   ",
+        "password": "K2648REU9YX4",
+        "expected": "Username is required.",
+        "synthetic": true
+      },
+      {
+        "caseId": "LOG-NEG-02",
+        "category": "negative",
+        "username": "locked_user",
+        "password": "TestPass1!",
+        "expected": "Account is locked.",
+        "synthetic": true
+      }
+    ],
+    "cart": [
+      {
+        "caseId": "CART-BND-01",
+        "category": "positive",
+        "product": "Terra Water Bottle",
+        "quantity": 1,
+        "expected": "accepted",
+        "synthetic": true
+      },
+      {
+        "caseId": "CART-BND-02",
+        "category": "positive",
+        "product": "Orbit Notebook",
+        "quantity": 10,
+        "expected": "accepted",
+        "synthetic": true
+      },
+      {
+        "caseId": "CART-BND-03",
+        "category": "boundary",
+        "product": "Nimbus Bike Light",
+        "quantity": 11,
+        "expected": "rejected (1..10)",
+        "synthetic": true
+      },
+      {
+        "caseId": "CART-BND-04",
+        "category": "boundary",
+        "product": "Orbit Notebook",
+        "quantity": 0,
+        "expected": "rejected (1..10)",
+        "synthetic": true
+      },
+      {
+        "caseId": "CART-BND-05",
+        "category": "boundary",
+        "product": "Aurora Backpack",
+        "quantity": -1,
+        "expected": "rejected (1..10)",
+        "synthetic": true
+      }
+    ]
+  }
+}

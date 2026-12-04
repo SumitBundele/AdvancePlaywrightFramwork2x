@@ -1,0 +1,52 @@
+name: AI QA Coding Assistant PoC
+
+on:
+  push:
+    paths:
+      - 'poc/**'
+      - '.github/workflows/poc-assistant.yml'
+  pull_request:
+    paths:
+      - 'poc/**'
+      - '.github/workflows/poc-assistant.yml'
+  workflow_dispatch:
+
+jobs:
+  poc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Run PoC suite and generate evidence
+        run: node poc/scripts/run-evidence.mjs
+
+      - name: Upload Playwright report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: poc-playwright-report
+          path: poc/playwright-report/
+          retention-days: 30
+
+      - name: Upload AI evidence pack
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: poc-ai-evidence
+          path: |
+            poc/evidence/
+            poc/drafts/
+            poc/testdata/generated/
+          retention-days: 30

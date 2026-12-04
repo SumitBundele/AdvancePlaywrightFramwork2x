@@ -1,0 +1,25 @@
+{
+  "name": "ai-qa-coding-assistant-poc",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Option B PoC: AI-powered QA Coding Assistant built around Playwright, TypeScript, BDD and a local mock shop application.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "mock": "node mock-app/server.mjs",
+    "agent": "node agent/cli.mjs",
+    "evidence": "node scripts/run-evidence.mjs",
+    "demo:locator": "node scripts/demo-locator.mjs",
+    "demo:break": "node scripts/set-variant.mjs v2",
+    "demo:restore": "node scripts/set-variant.mjs v1",
+    "capture:snapshots": "node scripts/capture-snapshots.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^10.5.0",
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0",
+    "typescript": "^6.0.0"
+  }
+}

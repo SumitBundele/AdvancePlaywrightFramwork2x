@@ -1,0 +1,18 @@
+$ npx playwright test --config playwright.config.ts --grep "@regression"
+
+
+Running 4 tests using 4 workers
+
+[1/4] [chromium] › tests\regression\locator-resilience.spec.ts:15:9 › Locator resilience @regression › the page object uses accessible locators instead of data-test only @regression @p2
+[2/4] [chromium] › tests\regression\locator-resilience.spec.ts:4:9 › Locator resilience @regression › accessible role and label locators are present on the login screen @regression @p2
+[3/4] [chromium] › tests\api\api.spec.ts:65:9 › Mock API @api › regression: order total equals subtotal + shipping + tax @regression @p1
+[4/4] [chromium] › tests\ui\cart.spec.ts:25:9 › US-2 Shopping cart @ui › regression: removing one of two products keeps the correct item @regression @p1
+[chromium] › tests\regression\locator-resilience.spec.ts:15:9 › Locator resilience @regression › the page object uses accessible locators instead of data-test only @regression @p2
+2026-12-04 10:02:53 [info] [LoginPage] goto /login
+
+[chromium] › tests\ui\cart.spec.ts:25:9 › US-2 Shopping cart @ui › regression: removing one of two products keeps the correct item @regression @p1
+2026-12-04 10:02:53 [info] [LoginPage] goto /login
+
+  4 passed (8.0s)
+npm notice run ai-qa-coding-assistant-poc@1.0.0 npx
+npm notice run playwright test --config playwright.config.ts --grep @regression --reporter=line

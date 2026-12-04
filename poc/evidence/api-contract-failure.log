@@ -1,0 +1,30 @@
+$ npx playwright test --config playwright.demo.config.ts --grep=@brittle-api
+
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › demo\api-contract.spec.ts:9:5 › DEMO: brittle API contract expects the old title field @brittle @brittle-api @api
+  1) [chromium] › demo\api-contract.spec.ts:9:5 › DEMO: brittle API contract expects the old title field @brittle @brittle-api @api 
+
+    Error: expect(received).toHaveProperty(path)
+
+    Expected path: "title"
+    Received path: []
+
+    Received value: {"currency": "USD", "description": "Weather-resistant everyday backpack. Synthetic demo product.", "displayName": "Aurora Backpack", "id": "p-1001", "inStock": true, "name": "Aurora Backpack", "price": 29.99}
+
+      12 |
+      13 |     const body = await response.json();
+    > 14 |     expect(body.products[0]).toHaveProperty('title');
+         |                              ^
+      15 | });
+      16 |
+        at C:\Users\SBundele\Documents\AdvancePlaywrightFramework\poc\demo\api-contract.spec.ts:14:30
+
+    Error Context: evidence\demo-results\api-contract-DEMO-brittle--e9992-eld-brittle-brittle-api-api-chromium\error-context.md
+
+
+  1 failed
+    [chromium] › demo\api-contract.spec.ts:9:5 › DEMO: brittle API contract expects the old title field @brittle @brittle-api @api 
+npm notice run ai-qa-coding-assistant-poc@1.0.0 npx
+npm notice run playwright test --config playwright.demo.config.ts --grep=@brittle-api --reporter=line

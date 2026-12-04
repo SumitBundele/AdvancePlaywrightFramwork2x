@@ -1,0 +1,42 @@
+
+Running 21 tests using 6 workers
+
+  ✓   1 [chromium] › tests\api\api.spec.ts:57:9 › Mock API @api › negative: out-of-stock product cannot be added @negative @p2 (139ms)
+  ✓   3 [chromium] › tests\api\api.spec.ts:24:9 › Mock API @api › negative: invalid credentials and protected cart return 401 @negative @security @p1 (147ms)
+  ✓   4 [chromium] › tests\api\api.spec.ts:6:9 › Mock API @api › positive: login and product catalogue contract @positive @smoke @p0 (191ms)
+  ✓   6 [chromium] › tests\api\api.spec.ts:96:9 › Mock API @api › negative: invalid postal code is rejected by the API @negative @p1 (200ms)
+  ✓   5 [chromium] › tests\api\api.spec.ts:37:9 › Mock API @api › boundary: quantity limits accept 10 and reject 0 or 11 @boundary @p1 (289ms)
+  ✓   7 [chromium] › tests\api\api.spec.ts:65:9 › Mock API @api › regression: order total equals subtotal + shipping + tax @regression @p1 (262ms)
+2026-12-04 10:01:56 [info] [LoginPage] goto /login
+  ✓   2 [chromium] › tests\regression\locator-resilience.spec.ts:4:9 › Locator resilience @regression › accessible role and label locators are present on the login screen @regression @p2 (832ms)
+2026-12-04 10:01:57 [info] [LoginPage] goto /login
+2026-12-04 10:01:57 [info] [LoginPage] goto /login
+2026-12-04 10:01:57 [info] [LoginPage] goto /login
+2026-12-04 10:01:57 [info] [LoginPage] goto /login
+2026-12-04 10:01:57 [info] [LoginPage] goto /login
+  ✓   8 [chromium] › tests\regression\locator-resilience.spec.ts:15:9 › Locator resilience @regression › the page object uses accessible locators instead of data-test only @regression @p2 (1.7s)
+2026-12-04 10:01:58 [info] [LoginPage] goto /login
+  ✓  13 [chromium] › tests\ui\cart.spec.ts:75:9 › US-2 Shopping cart @ui › negative: out-of-stock product cannot be added @negative @p2 (1.8s)
+  ✓   9 [chromium] › tests\ui\cart.spec.ts:10:9 › US-2 Shopping cart @ui › positive: adding a product updates the badge and cart @positive @smoke @p0 (2.7s)
+2026-12-04 10:01:59 [info] [LoginPage] goto /login
+  ✓  12 [chromium] › tests\ui\cart.spec.ts:61:9 › US-2 Shopping cart @ui › negative: checkout is blocked when the cart is empty @negative @p2 (2.5s)
+2026-12-04 10:01:59 [info] [LoginPage] goto /login
+2026-12-04 10:01:59 [info] [LoginPage] goto /login
+  ✓  11 [chromium] › tests\ui\cart.spec.ts:25:9 › US-2 Shopping cart @ui › regression: removing one of two products keeps the correct item @regression @p1 (3.1s)
+  ✓  10 [chromium] › tests\ui\cart.spec.ts:43:9 › US-2 Shopping cart @ui › boundary: quantity 10 is accepted and 11 is rejected @boundary @p1 (3.4s)
+2026-12-04 10:02:00 [info] [LoginPage] goto /login
+2026-12-04 10:02:00 [info] [LoginPage] goto /login
+  ✓  14 [chromium] › tests\ui\checkout.spec.ts:14:9 › US-3 Checkout @ui › positive: synthetic customer completes checkout @positive @e2e @smoke @p0 (3.4s)
+  ✓  19 [chromium] › tests\ui\login.spec.ts:21:9 › US-1 Login @ui › negative: wrong password shows a safe error message @negative @p1 (1.6s)
+  ✓  15 [chromium] › tests\ui\checkout.spec.ts:30:9 › US-3 Checkout @ui › negative: missing postal code shows validation feedback @negative @p1 (3.0s)
+2026-12-04 10:02:01 [info] [LoginPage] goto /login
+  ✓  16 [chromium] › tests\ui\checkout.spec.ts:44:9 › US-3 Checkout @ui › boundary: 4-character postal code is accepted @boundary @p1 (2.8s)
+  ✓  18 [chromium] › tests\ui\login.spec.ts:8:9 › US-1 Login @ui › positive: standard user signs in and sees the inventory @positive @smoke @p0 (1.9s)
+2026-12-04 10:02:02 [info] [LoginPage] goto /login
+  ✓  17 [chromium] › tests\ui\checkout.spec.ts:59:9 › US-3 Checkout @ui › boundary: 3-character postal code is rejected @boundary @p1 (2.7s)
+  ✓  20 [chromium] › tests\ui\login.spec.ts:36:9 › US-1 Login @ui › boundary: whitespace-only username is rejected @boundary @p1 (1.1s)
+  ✓  21 [chromium] › tests\ui\login.spec.ts:43:9 › US-1 Login @ui › negative: locked account is blocked @negative @security @p1 (1.0s)
+
+  21 passed (12.1s)
+npm notice run ai-qa-coding-assistant-poc@1.0.0 npx
+npm notice run playwright test --config playwright.config.ts

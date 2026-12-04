@@ -1,0 +1,3 @@
+Captured v1: login page + product API response
+Captured v2: login page + product API response
+Snapshots written to evidence\snapshots

@@ -1,0 +1,31 @@
+$ npx playwright test --config playwright.demo.config.ts --grep=@brittle-login
+
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › demo\brittle-login.spec.ts:10:5 › DEMO: brittle data-test locators break after a UI change @brittle @brittle-login
+  1) [chromium] › demo\brittle-login.spec.ts:10:5 › DEMO: brittle data-test locators break after a UI change @brittle @brittle-login 
+
+    Test timeout of 20000ms exceeded.
+
+    Error: locator.fill: Test timeout of 20000ms exceeded.
+    Call log:
+      - waiting for locator('[data-test="username"]')
+
+
+      10 | test('DEMO: brittle data-test locators break after a UI change @brittle @brittle-login', async ({ page }) => {
+      11 |     await page.goto('/login');
+    > 12 |     await page.locator('[data-test="username"]').fill('test_user');
+         |                                                  ^
+      13 |     await page.locator('[data-test="password"]').fill('TestPass1!');
+      14 |     await page.locator('[data-test="login-button"]').click();
+      15 |
+        at C:\Users\SBundele\Documents\AdvancePlaywrightFramework\poc\demo\brittle-login.spec.ts:12:50
+
+    Error Context: evidence\demo-results\brittle-login-DEMO-brittle-73969-hange-brittle-brittle-login-chromium\error-context.md
+
+
+  1 failed
+    [chromium] › demo\brittle-login.spec.ts:10:5 › DEMO: brittle data-test locators break after a UI change @brittle @brittle-login 
+npm notice run ai-qa-coding-assistant-poc@1.0.0 npx
+npm notice run playwright test --config playwright.demo.config.ts --grep=@brittle-login --reporter=line
